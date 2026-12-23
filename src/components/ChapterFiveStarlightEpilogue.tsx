@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { STAR_WISHES } from '../data/storyContent';
+import { STAR_WISHES, YEAR_COUPLET } from '../data/storyContent';
 
 interface ChapterFiveStarlightEpilogueProps {
   forceExpandAll: boolean;
@@ -361,6 +361,20 @@ export function ChapterFiveStarlightEpilogue({
             </div>
           ))}
         </div>
+
+        <figure className="year-couplet" aria-label="岁末新年寄语">
+          <figcaption className="year-couplet-eyebrow">
+            岁末留句 · 2026 — 2027
+          </figcaption>
+          <dl className="year-couplet-list">
+            {YEAR_COUPLET.map((item) => (
+              <div key={item.id} className="year-couplet-row">
+                <dt className="year-couplet-label">{item.label}</dt>
+                <dd className="year-couplet-line">{item.line}</dd>
+              </div>
+            ))}
+          </dl>
+        </figure>
 
         <footer className="letter-colophon">
           <div className="colophon-rule" aria-hidden="true" />

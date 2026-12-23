@@ -54,6 +54,12 @@ export interface StarWish {
   subtext: string;
 }
 
+export interface YearCoupletItem {
+  id: string;
+  label: string;
+  line: string;
+}
+
 export const CHAPTER_META = [
   { id: 'chapter-1', roman: 'I', shortTitle: '边界碎裂', title: '边界是如何悄悄碎掉的' },
   { id: 'chapter-2', roman: 'II', shortTitle: '停在春天', title: '停在春天的生活记录' },
@@ -421,5 +427,18 @@ export const STAR_WISHES: StarWish[] = [
     tag: '其四 · 烟火',
     text: '找个不赶时间的周末，再去厨房炖一锅放了半颗苹果与一点果酒的排骨。',
     subtext: '让房间里重新飘起热气腾腾的肉香，也把日子一笔一画记回纸上。',
+  },
+];
+
+export const YEAR_COUPLET: YearCoupletItem[] = [
+  {
+    id: 'to-2026',
+    label: '给 2026',
+    line: '一人破界成山海，心底还留桥头雾、锅中香。',
+  },
+  {
+    id: 'to-2027',
+    label: '给 2027',
+    line: '莫为远行再筑台，推门见人，抬头见星。',
   },
 ];

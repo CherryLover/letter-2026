@@ -1920,7 +1920,7 @@ button:focus-visible {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
-  margin-bottom: 64px;
+  margin-bottom: 56px;
 }
 
 .wish-card {
@@ -1955,6 +1955,69 @@ button:focus-visible {
   font-size: 13.5px;
   color: var(--night-muted);
   line-height: 1.7;
+}
+
+.year-couplet {
+  position: relative;
+  max-width: 680px;
+  margin: 0 auto 56px;
+  padding: 34px 36px;
+  border-radius: 12px;
+  background: linear-gradient(
+    180deg,
+    rgba(245, 223, 173, 0.05) 0%,
+    rgba(16, 26, 46, 0.28) 100%
+  );
+  border-top: 1px solid rgba(245, 223, 173, 0.24);
+  border-bottom: 1px solid rgba(245, 223, 173, 0.14);
+}
+
+.year-couplet-eyebrow {
+  margin: 0 0 24px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  color: rgba(245, 223, 173, 0.72);
+  text-transform: uppercase;
+}
+
+.year-couplet-list {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.year-couplet-row {
+  display: grid;
+  grid-template-columns: 82px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 20px;
+}
+
+.year-couplet-row + .year-couplet-row {
+  padding-top: 22px;
+  border-top: 1px dashed rgba(245, 223, 173, 0.15);
+}
+
+.year-couplet-label {
+  font-family: var(--font-serif);
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  color: var(--star-gold);
+  white-space: nowrap;
+  opacity: 0.92;
+}
+
+.year-couplet-line {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(17px, 2.3vw, 20px);
+  line-height: 1.85;
+  letter-spacing: 0.06em;
+  color: #f6f2e8;
+  font-weight: 400;
+  text-wrap: balance;
 }
 
 .letter-colophon {
@@ -2114,6 +2177,34 @@ button:focus-visible {
 
   .wishes-grid {
     grid-template-columns: 1fr;
+    margin-bottom: 42px;
+  }
+
+  .year-couplet {
+    margin-bottom: 44px;
+    padding: 26px 20px;
+  }
+
+  .year-couplet-eyebrow {
+    margin-bottom: 18px;
+  }
+
+  .year-couplet-list {
+    gap: 18px;
+  }
+
+  .year-couplet-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .year-couplet-row + .year-couplet-row {
+    padding-top: 18px;
+  }
+
+  .year-couplet-line {
+    font-size: 16.5px;
+    letter-spacing: 0.04em;
   }
 }
 
